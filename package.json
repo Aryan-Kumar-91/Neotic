@@ -15,7 +15,7 @@
         "test:watch": "vitest"
     },
     "dependencies": {
-        "@supabase/supabase-js": "^2.119.2",
+        "@supabase/supabase-js": "^2.120.0",
         "@types/react-syntax-highlighter": "^15.5.13",
         "@xyflow/react": "^12.12.1",
         "firebase": "^12.19.0",
