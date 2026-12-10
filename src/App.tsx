@@ -1,6 +1,7 @@
 import { lazy, Suspense } from "react";
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { RedirectAuthenticatedUser } from "@/components/ProtectedRoute";
+import RouteMetadata from "@/components/RouteMetadata";
 
 const Home = lazy(() => import("@/pages/Home"));
 const Login = lazy(() => import("@/pages/Login"));
@@ -22,6 +23,7 @@ function PageLoader() {
 export default function App() {
   return (
     <BrowserRouter>
+      <RouteMetadata />
       <Suspense fallback={<PageLoader />}>
         <Routes>
           <Route element={<RedirectAuthenticatedUser />}>

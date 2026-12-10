@@ -1,11 +1,5 @@
-import React from "react";
 import { Link } from "react-router-dom";
 import { ArrowLeft, Shield } from "lucide-react";
-
-export const metadata = {
-  title: "Privacy Policy | Neotic",
-  description: "Privacy policy and terms of service for Neotic AI reasoning platform.",
-};
 
 export default function PrivacyPage() {
   return (

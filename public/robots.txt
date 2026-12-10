@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /ws/
+Disallow: /collab/
+
+Sitemap: https://neotic-d3c1f.web.app/sitemap.xml
