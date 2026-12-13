@@ -66,10 +66,40 @@ The Neotic engine orchestrates a low-latency pipeline between the user and the L
 ### Prerequisites
 
 - **Node.js** v22.x — [nodejs.org](https://nodejs.org)
-- **pnpm** v11.x — installed automatically via corepack or `npm i -g pnpm`
+- **pnpm** v11.x+ — installed automatically via corepack or `npm i -g pnpm`
 - **Python** 3.10 or newer — [python.org](https://www.python.org)
+- **GNU Make** — optional for manual two-terminal startup, required for `make demo` (see installation steps below)
 - **Firebase Project** (for Authentication & Session Sync)
 - **Google AI Studio API Key** (Gemini 2.0 Flash)
+
+### Installing `make` (by OS)
+
+- **Windows** (choose one, then restart your terminal):
+  - **winget:** `winget install ezwinports.make`
+  - **Scoop:** `scoop install make`
+  - **Chocolatey:** `choco install make`
+  - **WSL (Ubuntu):** `sudo apt update && sudo apt install -y make`
+- **macOS:**
+  - **Xcode Command Line Tools (recommended):** `xcode-select --install`
+  - **Homebrew:** `brew install make` (installs as `gmake`; follow Homebrew's `PATH` note if you want it as `make`)
+- **Linux:**
+  - **Ubuntu / Debian:** `sudo apt update && sudo apt install -y make`
+  - **Fedora / RHEL:** `sudo dnf install -y make`
+  - **Arch Linux:** `sudo pacman -S make`
+
+### Quick Start (`make demo`)
+
+Once dependencies are installed and `.env.local` and `server/.env` are configured (from `.env.example`), run the entire stack from the project root with a single command:
+
+```bash
+# Install frontend & backend dependencies (first-time setup)
+make install
+
+# Run both FastAPI backend (:8001) and Vite frontend (:3000)
+make demo
+```
+
+Other useful `Makefile` targets: `make help`, `make frontend`, `make backend`, `make test`, `make lint`, `make build`, `make docker`.
 
 ---
 
@@ -175,8 +205,10 @@ Neotic/
 │   │   ├── types/      # Pydantic request/response schemas
 │   │   └── validators/ # Chat input validation
 │   ├── tests/          # Pytest backend API test suite
+│   ├── run_demo.py     # Cross-platform launcher for `make demo`
 │   └── server.py       # FastAPI application entry point
 ├── public/             # Static assets, architecture diagrams, and previews
+├── Makefile            # Project automation targets (`make demo`, `make install`, etc.)
 └── .github/workflows/  # Automated CI/CD pipelines (CI, Backend CI, CodeQL, Docker)
 ```
 
