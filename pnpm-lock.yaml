@@ -204,8 +204,8 @@ importers:
         specifier: ^12.19.0
         version: 12.19.0
       html-to-image:
-        specifier: ^1.11.13
-        version: 1.11.13
+        specifier: ^2.3.2
+        version: 2.3.2
       lucide-react:
         specifier: ^1.92.0
         version: 1.92.0(@types/react@19.3.0)(react@19.3.0)
@@ -1525,8 +1525,8 @@ packages:
     resolution: {integrity: sha512-UikN5yr7xsCDAq87Or5or0PAlD3HJJOKVzM05az588WnpDJ4Ux7a2A53Qi6gofGg2/EtvF/H4hCi/TXfCW4Y6w==}
     engines: {node: ^22.13.0 || >=24.0.0}
 
-  html-to-image@1.11.13:
-    resolution: {integrity: sha512-cuOPoI7WApyhBElTTb9oqsawRvZ0rHhaHwghRLlTuffoD1B2aDemlCruLeZrUIIdvG7gs9xeELEPm6PhuASqrg==}
+  html-to-image@2.3.2:
+    resolution: {integrity: sha512-Q1hwtdathFJx85RAgx8y4o8Hfp1jEJYJ3WGWLLos7lxTRbVDzji0yozN19Hk9sbfcdF/45CKCkPsVFs6NVRgog==}
 
   http-parser-js@0.5.10:
     resolution: {integrity: sha512-Pysuw9XpUq5dVc/2SMHpuTY01RFl8fttgcyunjL7eEMhGM3cI4eOmiCycJDVCo/7O7ClfQD3SaI6ftDzqOXYMA==}
@@ -3537,7 +3537,7 @@ snapshots:
     transitivePeerDependencies:
       - '@noble/hashes'
 
-  html-to-image@1.11.13: {}
+  html-to-image@2.3.2: {}
 
   http-parser-js@0.5.10: {}
 

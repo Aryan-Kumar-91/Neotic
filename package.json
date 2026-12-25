@@ -19,7 +19,7 @@
         "@types/react-syntax-highlighter": "^15.5.13",
         "@xyflow/react": "^12.12.1",
         "firebase": "^12.19.0",
-        "html-to-image": "^1.11.13",
+        "html-to-image": "^2.3.2",
         "lucide-react": "^1.92.0",
         "react": "19.3.0",
         "react-dom": "19.3.0",
